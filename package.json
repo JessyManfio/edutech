@@ -1,0 +1,25 @@
+{
+  "name": "edutech-portal",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Projeto de extensão: portal EduTech com API Express, Bootstrap e UX/KPI.",
+  "main": "api/server.js",
+  "scripts": {
+    "start": "node api/server.js",
+    "dev": "NODE_ENV=development node api/server.js"
+  },
+  "keywords": [
+    "express",
+    "bootstrap",
+    "crud",
+    "ux",
+    "kpi",
+    "educacao"
+  ],
+  "author": "Jessica Manfio Silva",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.2"
+  }
+}

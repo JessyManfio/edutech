@@ -1,0 +1,7 @@
+:root { --gap: 1rem; }
+body.alto-contraste, body.alto-contraste * {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-color: #fff !important;
+}
+table td, table th { vertical-align: middle; }
